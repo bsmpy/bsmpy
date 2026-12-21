@@ -19,7 +19,7 @@ Websites, mobile apps, game servers and integrations, from the first sketch to p
 |---|---|---|
 | **[BSM \| Arena](https://bs.bsm.best)** | Football servers for BombSquad with ranked 3v3 and 4v4, clubs, live matches and 3D replays. [Android app](https://play.google.com/store/apps/details?id=uz.bsms.app) | Django, React, Kotlin, Rust |
 | **[Digital Library](https://github.com/bsmpy/Digital-Library)** | Online library for students in Uzbekistan with HEMIS sign-in and an admin panel | Django, React |
-| **[Maktab davomat](https://github.com/bsmpy/maktab-davomat)** | School attendance for parents: web cabinet, Telegram bot and Hikvision turnstiles | Django, React, aiogram |
+| **[School Attendance](https://github.com/bsmpy/School-Attendance)** | School attendance for parents: web cabinet, Telegram bot and Hikvision turnstiles | Django, React, aiogram |
 
 ### Stack
 
